@@ -647,6 +647,7 @@ function renderGrid() {
       <article class="product-card ${spanClass}" data-reveal style="--i:${idx % 8}">
         <div class="product-card-media">
           ${window.BN_ACC ? window.BN_ACC.ribbon(p) : ''}
+          ${window.QUEIMA_ACC ? window.QUEIMA_ACC.ribbon(p) : ''}
           ${p.video || (p.videos && p.videos.length) ? `<span class="video-badge">
             <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" style="margin-right: 4px; vertical-align: middle;">
               <path d="M8 5v14l11-7z"/>
@@ -1024,6 +1025,7 @@ function renderProductDetail(p) {
   // Inicializar os seletores interativos
   initDetailSelectors(p);
   if (window.BN_ACC) window.BN_ACC.afterDetail(p);
+  if (window.QUEIMA_ACC) window.QUEIMA_ACC.afterDetail(p);
   const bz = document.getElementById('banner-zoom');
   if (bz && window.Motion) bz.addEventListener('click', () => window.Motion.lightbox(`assets/img/banners/${p.slug}.webp`, `Banner ${p.name}`));
 }
@@ -1267,6 +1269,8 @@ function initDetailSelectors(p) {
       const variantParts = [];
       if (colorName) variantParts.push((bnOff ? window.BN_ACC.fieldLabel(p) : 'Cor') + ': ' + colorName);
       if (varLabel && !(colorName && normalizeText(varLabel).trim() === normalizeText(colorName).trim())) variantParts.push(varLabel);
+      const qSku = bnOff ? null : resolveSku(p, colorName, varLabel);
+      if (qSku && window.QUEIMA_ACC && window.QUEIMA_ACC.row(qSku)) variantParts.push('Queima de Estoque');
       window.MinhaSelecao.addItem({
         catalog: 'acessorios',
         productId: String(p.id),
