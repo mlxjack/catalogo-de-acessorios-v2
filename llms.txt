@@ -1,0 +1,116 @@
+# Chumbada Oficial — Catálogo de Acessórios
+
+> Acessórios de pesca: linhas, alicates, snaps, estojos, suportes de vara, secretárias e muito mais. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **sem preços**, para consulta de produtos. Os preços de atacado aparecem na loja B2B para lojistas aprovados.
+
+Todos os catálogos da Chumbada: https://catalogos.chumbada.com.br/ (resumo para IA: https://catalogos.chumbada.com.br/llms.txt)
+
+## Produtos (82)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Adaptador da Secretária](https://acessorios.chumbada.com.br/#/produto/adaptador-da-secretaria)
+- [Adaptador de Carretilha Kit com 4](https://acessorios.chumbada.com.br/#/produto/adaptador-de-carretilha-kit-com-4)
+- [Adaptador de Vara para Suporte de Molinete](https://acessorios.chumbada.com.br/#/produto/adaptador-de-vara-para-suporte-de-molinete)
+- [Agulha de Tarrafa](https://acessorios.chumbada.com.br/#/produto/agulha-de-tarrafa)
+- [Alicate de Pesca](https://acessorios.chumbada.com.br/#/produto/alicate-de-pesca)
+- [Amarra Vara Velcro](https://acessorios.chumbada.com.br/#/produto/amarra-vara-velcro)
+- [Apoio para Barco com Elástico](https://acessorios.chumbada.com.br/#/produto/apoio-para-barco-com-elastico)
+- [Atrativo Comum](https://acessorios.chumbada.com.br/#/produto/atrativo-comum)
+- [Atrativo Holográfico](https://acessorios.chumbada.com.br/#/produto/atrativo-holografico)
+- [Avental Chumbada](https://acessorios.chumbada.com.br/#/produto/avental-chumbada)
+- [Bastão Luminoso](https://acessorios.chumbada.com.br/#/produto/bastao-luminoso)
+- [Blusa Corta Vento Comfort](https://acessorios.chumbada.com.br/#/produto/blusa-corta-vento-comfort)
+- [Blusa Corta Vento Esporte](https://acessorios.chumbada.com.br/#/produto/blusa-corta-vento-esporte)
+- [Blusa Corta Vento Presa Viva](https://acessorios.chumbada.com.br/#/produto/blusa-corta-vento-presa-viva)
+- [Boné Chumbada](https://acessorios.chumbada.com.br/#/produto/bone-chumbada)
+- [Calça Corta Vento Esporte](https://acessorios.chumbada.com.br/#/produto/calca-corta-vento-esporte)
+- [Calça Elastic Comfort](https://acessorios.chumbada.com.br/#/produto/calca-elastic-comfort)
+- [Camisa de Pesca](https://acessorios.chumbada.com.br/#/produto/camiseta-de-pesca-masculina)
+- [Carretel para Chicotes](https://acessorios.chumbada.com.br/#/produto/carretel-para-chicotes)
+- [Carretel Retangular](https://acessorios.chumbada.com.br/#/produto/carretel-retangular)
+- [Chapéu de Palha Chumbada](https://acessorios.chumbada.com.br/#/produto/chapeu-de-palha-chumbada)
+- [Chicotes Montados (3 unidades)](https://acessorios.chumbada.com.br/#/produto/chicotes-montados-3-unidades)
+- [Clip Vara (com fita dupla face)](https://acessorios.chumbada.com.br/#/produto/clip-vara-com-fita-dupla-face)
+- [Cobre nó P, M e G](https://acessorios.chumbada.com.br/#/produto/cobreno-p-m-e-g)
+- [Copo Organizador](https://acessorios.chumbada.com.br/#/produto/copo-organizador)
+- [Copo para Carretel G](https://acessorios.chumbada.com.br/#/produto/copo-para-carretel-g)
+- [Dedeira](https://acessorios.chumbada.com.br/#/produto/dedeira-chumbada)
+- [Destorcedor Triplo](https://acessorios.chumbada.com.br/#/produto/destorcedor-triplo)
+- [Destorcedores](https://acessorios.chumbada.com.br/#/produto/destorcedores)
+- [Elastricot 150m](https://acessorios.chumbada.com.br/#/produto/elastricot-150m)
+- [Estilingue](https://acessorios.chumbada.com.br/#/produto/estilingue)
+- [Imã Fix](https://acessorios.chumbada.com.br/#/produto/ima-fix)
+- [Iscador Agulhão](https://acessorios.chumbada.com.br/#/produto/iscador-agulhao)
+- [Iscador Duplo Branco ou Cristal](https://acessorios.chumbada.com.br/#/produto/iscador-duplo-branco-ou-cristal)
+- [Iscador Preto ou Cristal](https://acessorios.chumbada.com.br/#/produto/iscador-preto-ou-cristal)
+- [Jaqueta de Pesca](https://acessorios.chumbada.com.br/#/produto/jaqueta-de-pesca)
+- [Kit Atrativo Cônico 85mm - 5 Filetes com 10 Unidades](https://acessorios.chumbada.com.br/#/produto/kit-atrativo-conico-85mm-5-filetes-com-10-unidades)
+- [Kit Enrolador](https://acessorios.chumbada.com.br/#/produto/kit-enrolador)
+- [Kit Suporte Carretilha e Molinete Individual](https://acessorios.chumbada.com.br/#/produto/kit-suporte-carretilha-e-molinete-individual)
+- [Linha Multi Verax 4X 300m](https://acessorios.chumbada.com.br/#/produto/linha-multi-verax-4x-300m)
+- [Micro Snap + Cobre Nó M](https://acessorios.chumbada.com.br/#/produto/micro-snap-cobre-no-m)
+- [Mini Atrativo Comum](https://acessorios.chumbada.com.br/#/produto/mini-atrativo-comum)
+- [Mini Atrativo Holográfico](https://acessorios.chumbada.com.br/#/produto/mini-atrativo-holografico)
+- [Mini Secretária](https://acessorios.chumbada.com.br/#/produto/mini-secretaria)
+- [Miçanga de Vidro](https://acessorios.chumbada.com.br/#/produto/micanga-de-vidro)
+- [Miçangas de Latão (Pacote com 30)](https://acessorios.chumbada.com.br/#/produto/micangas-de-latao-pacote-com-30)
+- [Nano Pipe Borracha](https://acessorios.chumbada.com.br/#/produto/nano-pipe-borracha)
+- [Nó de Correr Kit com 4 peças](https://acessorios.chumbada.com.br/#/produto/no-de-correr-kit-com-4-pecas)
+- [Pincho Jig de Treino](https://acessorios.chumbada.com.br/#/produto/pincho-jig-de-treino)
+- [Pipa Kit com 2](https://acessorios.chumbada.com.br/#/produto/pipa-kit-com-2)
+- [Porta Elastricot](https://acessorios.chumbada.com.br/#/produto/porta-elastricot)
+- [Porta Isca e Chumbada](https://acessorios.chumbada.com.br/#/produto/porta-isca-e-chumbada)
+- [Porta Pernada Cano](https://acessorios.chumbada.com.br/#/produto/porta-pernada-cano)
+- [Porta Pernada Compacto](https://acessorios.chumbada.com.br/#/produto/porta-pernada-compacto)
+- [Porta Pernadas e Chicotes](https://acessorios.chumbada.com.br/#/produto/porta-pernadas-e-chicotes)
+- [Protetor de Bobina P e G](https://acessorios.chumbada.com.br/#/produto/protetor-de-bobina-p-e-g)
+- [Resgata Isca](https://acessorios.chumbada.com.br/#/produto/resgata-isca)
+- [Rotor de Engate Rápido Cabeça de Cobra](https://acessorios.chumbada.com.br/#/produto/rotor-de-engate-rapido-cabeca-de-cobra)
+- [Rotor de Engate Rápido V](https://acessorios.chumbada.com.br/#/produto/rotor-de-engate-rapido-v)
+- [Régua Cantoneira](https://acessorios.chumbada.com.br/#/produto/regua-cantoneira)
+- [Saca Anzol / Desembuchador](https://acessorios.chumbada.com.br/#/produto/saca-anzol-desembuchador)
+- [Saca Anzol de Competição Inox](https://acessorios.chumbada.com.br/#/produto/saca-anzol-de-competicao-inox)
+- [Secretária Paredão](https://acessorios.chumbada.com.br/#/produto/secretaria-paredao)
+- [Snap Double](https://acessorios.chumbada.com.br/#/produto/snap-double)
+- [Snap Francês](https://acessorios.chumbada.com.br/#/produto/snap-frances)
+- [Snap Gota](https://acessorios.chumbada.com.br/#/produto/snap-gota)
+- [Snap Single](https://acessorios.chumbada.com.br/#/produto/snap-single)
+- [Snap Universal + Cobrenó G](https://acessorios.chumbada.com.br/#/produto/snap-universal-cobreno-g)
+- [Stopper Cilíndrico P, M, G](https://acessorios.chumbada.com.br/#/produto/stopper-cilindrico-p-m-g)
+- [Stopper Oliva P, M, G](https://acessorios.chumbada.com.br/#/produto/stopper-oliva-p-m-g)
+- [Suporte de Vara de Parede](https://acessorios.chumbada.com.br/#/produto/suporte-de-vara-de-parede)
+- [Suporte de Vara Premium Completo](https://acessorios.chumbada.com.br/#/produto/suporte-de-vara-premium-completo)
+- [Suporte de Vara Slim](https://acessorios.chumbada.com.br/#/produto/suporte-de-vara-slim)
+- [Suporte de Vara Slim em Borracha](https://acessorios.chumbada.com.br/#/produto/suporte-de-vara-slim-em-borracha)
+- [Suporte Horizontal Completo](https://acessorios.chumbada.com.br/#/produto/suporte-horizontal-completo)
+- [Suporte para Molinetes](https://acessorios.chumbada.com.br/#/produto/suporte-para-molinetes)
+- [Tela de Espremer Iscas](https://acessorios.chumbada.com.br/#/produto/tela-de-espremer-iscas)
+- [Toalha de Mão](https://acessorios.chumbada.com.br/#/produto/toalha-de-mao)
+- [Tripé para Secretária](https://acessorios.chumbada.com.br/#/produto/tripe-para-secretaria)
+- [Tubeneck Premium](https://acessorios.chumbada.com.br/#/produto/tubeneck-premium)
+- [Tubeneck Tradicional](https://acessorios.chumbada.com.br/#/produto/tubeneck-tradicional)
+- [Varal Chumbada](https://acessorios.chumbada.com.br/#/produto/varal-chumbada)
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
